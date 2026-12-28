@@ -14,13 +14,6 @@
     "time": "20:30"
   },
   {
-    "id": "Aperi Supper|13/02/2027|20:00",
-    "service": "Aperi Supper",
-    "date": "13/02/2027",
-    "weekday": "Sabato",
-    "time": "20:00"
-  },
-  {
     "id": "Aperi Supper|13/02/2027|20:30",
     "service": "Aperi Supper",
     "date": "13/02/2027",
@@ -306,41 +299,6 @@
     "date": "29/05/2027",
     "weekday": "Sabato",
     "time": "20:30"
-  },
-  {
-    "id": "Turin Brunch|20/03/2027|11:30",
-    "service": "Turin Brunch",
-    "date": "20/03/2027",
-    "weekday": "Sabato",
-    "time": "11:30"
-  },
-  {
-    "id": "Turin Brunch|20/03/2027|11:45",
-    "service": "Turin Brunch",
-    "date": "20/03/2027",
-    "weekday": "Sabato",
-    "time": "11:45"
-  },
-  {
-    "id": "Turin Brunch|20/03/2027|12:00",
-    "service": "Turin Brunch",
-    "date": "20/03/2027",
-    "weekday": "Sabato",
-    "time": "12:00"
-  },
-  {
-    "id": "Turin Brunch|20/03/2027|12:15",
-    "service": "Turin Brunch",
-    "date": "20/03/2027",
-    "weekday": "Sabato",
-    "time": "12:15"
-  },
-  {
-    "id": "Turin Brunch|20/03/2027|12:30",
-    "service": "Turin Brunch",
-    "date": "20/03/2027",
-    "weekday": "Sabato",
-    "time": "12:30"
   },
   {
     "id": "Turin Brunch|17/04/2027|11:30",
