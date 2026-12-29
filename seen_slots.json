@@ -1,45 +1,10 @@
 [
   {
-    "id": "Aperi Supper|27/02/2027|20:30",
-    "service": "Aperi Supper",
-    "date": "27/02/2027",
-    "weekday": "Sabato",
-    "time": "20:30"
-  },
-  {
-    "id": "Aperi Supper|13/03/2027|19:30",
-    "service": "Aperi Supper",
-    "date": "13/03/2027",
-    "weekday": "Sabato",
-    "time": "19:30"
-  },
-  {
-    "id": "Aperi Supper|13/03/2027|20:00",
-    "service": "Aperi Supper",
-    "date": "13/03/2027",
-    "weekday": "Sabato",
-    "time": "20:00"
-  },
-  {
-    "id": "Aperi Supper|20/03/2027|19:30",
-    "service": "Aperi Supper",
-    "date": "20/03/2027",
-    "weekday": "Sabato",
-    "time": "19:30"
-  },
-  {
     "id": "Aperi Supper|27/03/2027|19:30",
     "service": "Aperi Supper",
     "date": "27/03/2027",
     "weekday": "Sabato",
     "time": "19:30"
-  },
-  {
-    "id": "Aperi Supper|27/03/2027|20:00",
-    "service": "Aperi Supper",
-    "date": "27/03/2027",
-    "weekday": "Sabato",
-    "time": "20:00"
   },
   {
     "id": "Aperi Supper|27/03/2027|20:30",
@@ -236,110 +201,5 @@
     "date": "29/05/2027",
     "weekday": "Sabato",
     "time": "20:30"
-  },
-  {
-    "id": "Turin Brunch|15/05/2027|11:30",
-    "service": "Turin Brunch",
-    "date": "15/05/2027",
-    "weekday": "Sabato",
-    "time": "11:30"
-  },
-  {
-    "id": "Turin Brunch|15/05/2027|11:45",
-    "service": "Turin Brunch",
-    "date": "15/05/2027",
-    "weekday": "Sabato",
-    "time": "11:45"
-  },
-  {
-    "id": "Turin Brunch|15/05/2027|12:00",
-    "service": "Turin Brunch",
-    "date": "15/05/2027",
-    "weekday": "Sabato",
-    "time": "12:00"
-  },
-  {
-    "id": "Turin Brunch|15/05/2027|12:15",
-    "service": "Turin Brunch",
-    "date": "15/05/2027",
-    "weekday": "Sabato",
-    "time": "12:15"
-  },
-  {
-    "id": "Turin Brunch|15/05/2027|12:30",
-    "service": "Turin Brunch",
-    "date": "15/05/2027",
-    "weekday": "Sabato",
-    "time": "12:30"
-  },
-  {
-    "id": "Turin Brunch|22/05/2027|11:30",
-    "service": "Turin Brunch",
-    "date": "22/05/2027",
-    "weekday": "Sabato",
-    "time": "11:30"
-  },
-  {
-    "id": "Turin Brunch|22/05/2027|11:45",
-    "service": "Turin Brunch",
-    "date": "22/05/2027",
-    "weekday": "Sabato",
-    "time": "11:45"
-  },
-  {
-    "id": "Turin Brunch|22/05/2027|12:00",
-    "service": "Turin Brunch",
-    "date": "22/05/2027",
-    "weekday": "Sabato",
-    "time": "12:00"
-  },
-  {
-    "id": "Turin Brunch|22/05/2027|12:15",
-    "service": "Turin Brunch",
-    "date": "22/05/2027",
-    "weekday": "Sabato",
-    "time": "12:15"
-  },
-  {
-    "id": "Turin Brunch|22/05/2027|12:30",
-    "service": "Turin Brunch",
-    "date": "22/05/2027",
-    "weekday": "Sabato",
-    "time": "12:30"
-  },
-  {
-    "id": "Turin Brunch|29/05/2027|11:30",
-    "service": "Turin Brunch",
-    "date": "29/05/2027",
-    "weekday": "Sabato",
-    "time": "11:30"
-  },
-  {
-    "id": "Turin Brunch|29/05/2027|11:45",
-    "service": "Turin Brunch",
-    "date": "29/05/2027",
-    "weekday": "Sabato",
-    "time": "11:45"
-  },
-  {
-    "id": "Turin Brunch|29/05/2027|12:00",
-    "service": "Turin Brunch",
-    "date": "29/05/2027",
-    "weekday": "Sabato",
-    "time": "12:00"
-  },
-  {
-    "id": "Turin Brunch|29/05/2027|12:15",
-    "service": "Turin Brunch",
-    "date": "29/05/2027",
-    "weekday": "Sabato",
-    "time": "12:15"
-  },
-  {
-    "id": "Turin Brunch|29/05/2027|12:30",
-    "service": "Turin Brunch",
-    "date": "29/05/2027",
-    "weekday": "Sabato",
-    "time": "12:30"
   }
 ]
