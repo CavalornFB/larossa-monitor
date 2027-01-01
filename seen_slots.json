@@ -1,26 +1,5 @@
 [
   {
-    "id": "Aperi Supper|03/04/2027|19:30",
-    "service": "Aperi Supper",
-    "date": "03/04/2027",
-    "weekday": "Sabato",
-    "time": "19:30"
-  },
-  {
-    "id": "Aperi Supper|03/04/2027|20:00",
-    "service": "Aperi Supper",
-    "date": "03/04/2027",
-    "weekday": "Sabato",
-    "time": "20:00"
-  },
-  {
-    "id": "Aperi Supper|03/04/2027|20:30",
-    "service": "Aperi Supper",
-    "date": "03/04/2027",
-    "weekday": "Sabato",
-    "time": "20:30"
-  },
-  {
     "id": "Aperi Supper|10/04/2027|19:30",
     "service": "Aperi Supper",
     "date": "10/04/2027",
